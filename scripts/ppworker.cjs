@@ -13,7 +13,7 @@ function generateAdaptiveIcons(input, output) {
     }
 
     // icon背景颜色,可设置为none透明
-    const bgColor = '#FFFFFF'
+    const bgColor = '#FF6900'
     // 一般0.75, 前景最大占比（安全区）
     const foregroundScale = 0.68
 
